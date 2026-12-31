@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trouble Magia Walkthrough · đủ 16 kết</title>
+<meta name="description" content="Chọn gì để xem đủ 16 kết của Trouble Magia (Switch): Lars, Ricardo, Alexei, Isaiah, Sion và NORMAL END. Chữ lựa chọn lấy nguyên từ bản tiếng Anh.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trouble Magia Walkthrough">
+<meta property="og:description" content="Đủ 16 kết, chỉ cần START hai lần. Chữ lựa chọn lấy nguyên từ bản tiếng Anh.">
+<meta property="og:url" content="https://foxiary.github.io/Trouble-Magia-EN/">
+<meta name="theme-color" content="#3a1480">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233a1480'/%3E%3Cpath d='M20 20L18 6L28 14H36L46 6L44 20C49 26 48 34 43 38C50 44 52 52 51 60H13C12 52 14 44 21 38C16 34 15 26 20 20Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Signika:wght@400;600;700&display=swap">
+<style>
+:root{
+  --night:#3a1480; --button:#5512b5; --ink:#2b1a50; --soft:#65597f; --line:#d9cdee; --paper:#fff; --bg:#f3edfb;
+  --teal:#0b6f8a; --teal-bg:#d8f2f8; --happy:#b01c7c; --merry:#8a5400; --bad:#45405f; --normal:#0b6f8a;
+  --c1:#5468cf; --c1b:#6b7edb; --c2:#dccb3c; --c2b:#e8dc6c; --c3:#b3244b; --c3b:#c43f62; --c4:#249a4a; --c4b:#3aad60; --c5:#7429d6; --c5b:#8944e4; --c0:#45bcd6; --c0b:#6bcee3;
+  --display:"Grenze Gotisch","Palatino Linotype",serif; --body:"Signika","Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.5 var(--body);color:var(--ink);background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='96'%3E%3Cpath d='M28 0L56 48L28 96L0 48Z' fill='%23ece3f8'/%3E%3C/svg%3E")}
+a{color:var(--button)}
+b,strong{font-weight:600}
+ol,ul{list-style:none}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h2{font:600 2.4rem/1.1 var(--display);letter-spacing:.01em}
+.r1{--c:var(--c1);--cb:var(--c1b)}.r2{--c:var(--c2);--cb:var(--c2b)}.r3{--c:var(--c3);--cb:var(--c3b)}.r4{--c:var(--c4);--cb:var(--c4b)}.r5{--c:var(--c5);--cb:var(--c5b)}.r0{--c:var(--c0);--cb:var(--c0b)}
+
+/* đầu trang */
+.hero{position:relative;color:#fff;background:var(--night) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='124'%3E%3Cpath d='M36 0L72 62L36 124L0 62Z' fill='%2346198f'/%3E%3C/svg%3E");padding:44px 0 62px}
+.hero .wrap{display:flex;align-items:flex-end;gap:28px}
+.hero h1{font:600 clamp(3.4rem,11vw,6.6rem)/.86 var(--display)}
+.hero p{max-width:34rem;margin-top:20px;font-size:1.1875rem}
+.cat{flex:none;width:clamp(92px,17vw,176px);margin:0 0 -63px auto;position:relative;z-index:2}
+.lace{position:absolute;left:0;right:0;bottom:-1px;height:13px;z-index:1;background:radial-gradient(circle at 11px 13px,var(--night) 2px,transparent 2.5px) 0 -3px/22px 16px repeat-x,radial-gradient(circle at 11px 13px,#fff 10.6px,transparent 11.2px) 0 0/22px 13px repeat-x}
+
+/* thanh mục lục */
+nav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:2px solid var(--line)}
+nav .in{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;overflow-x:auto;scrollbar-width:none}
+nav .in::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:13px 12px 10px;color:var(--ink);text-decoration:none;font-weight:600;border-bottom:4px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a.on{border-color:var(--c,var(--button))}
+section{padding-top:56px;scroll-margin-top:36px}
+
+/* lộ trình */
+.runs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px}
+.run{background:var(--paper);border:2px solid var(--night);padding:22px 24px 24px}
+.run h3{font:600 1.7rem/1.1 var(--display);margin-bottom:4px}
+.run>p{color:var(--soft);margin-bottom:14px}
+.run li{position:relative;padding:0 0 14px 26px}
+.run li::before{content:"";position:absolute;left:3px;top:.42em;width:11px;height:11px;transform:rotate(45deg);background:var(--button)}
+.run li:not(:last-child)::after{content:"";position:absolute;left:8px;top:1.3em;bottom:-.3em;width:1px;background:var(--line)}
+.run li.open{color:var(--teal);font-weight:600}.run li.open::before{background:var(--teal)}
+.run li:last-child{padding-bottom:0}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;margin-top:26px}
+.how h3{font-weight:600;font-size:1.0625rem}
+.how li{margin-top:7px}
+kbd{display:inline-block;min-width:1.7em;padding:0 .42em;text-align:center;font:600 .9375rem/1.5 var(--body);color:#fff;background:var(--bad);border-radius:.8em}
+.sample{display:inline-block;padding:0 13px;color:#fff;background:var(--button);clip-path:polygon(0 0,100% 0,calc(100% - 6px) 50%,100% 100%,0 100%,6px 50%)}
+
+/* 16 kết */
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:20px}
+.bd{display:block;background:var(--paper);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
+.bd .tag{display:block;padding:8px 14px;background:repeating-linear-gradient(90deg,var(--c) 0 12px,var(--cb) 12px 24px)}
+.tag span,.stripe h2 span{display:inline-block;background:#fff;color:var(--ink);transform:rotate(-1.2deg);box-shadow:0 0 0 2px var(--c),0 0 0 4px #fff}
+.tag span{font:600 1.35rem/1.2 var(--display);padding:1px 12px 3px}
+.bd>span{display:block;padding:9px 16px;border-top:1px solid var(--line);line-height:1.3}
+.bd i,.end h3{display:block;font-style:normal;font-weight:700;font-size:.875rem;letter-spacing:.03em}
+.happy i{color:var(--happy)}.merry i{color:var(--merry)}.bad i{color:var(--bad)}.normal i{color:var(--normal)}
+.bd:hover{border-color:var(--ink)}.bd:hover .tag span{transform:none}
+
+/* từng route */
+.stripe{padding:20px 22px;background:repeating-linear-gradient(90deg,var(--c) 0 16px,var(--cb) 16px 32px)}
+.stripe h2 span{padding:2px 22px 7px;font-size:2.7rem;line-height:1.1}
+.meta{background:var(--paper);border:1px solid var(--line);border-top:0;padding:14px 22px}
+.cols{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:20px}
+.list{background:var(--paper);border:1px solid var(--line);padding:8px 22px 22px}
+.ch{padding:20px 0 4px;color:var(--soft);line-height:1.3}
+.ch b{font-size:.875rem;letter-spacing:.03em;color:var(--ink);margin-right:6px}
+.q{display:grid;grid-template-columns:34px minmax(0,1fr);padding:7px 0}
+.q>i{font-style:normal;font-weight:600;color:var(--soft);padding-top:5px;font-variant-numeric:tabular-nums}
+.o{padding:5px 18px;line-height:1.35;color:var(--soft)}
+.o.on,.end li{color:#fff;font-weight:600;background:var(--button);clip-path:polygon(0 0,100% 0,calc(100% - 9px) 50%,100% 100%,0 100%,9px 50%)}
+.q small,.w small{display:block;padding:3px 18px 0;font-size:.9375rem;line-height:1.4;color:var(--soft)}
+.sv{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin:16px -22px 8px;padding:9px 22px;background:var(--teal-bg);border-left:6px solid var(--teal);line-height:1.35}
+.sv b{color:var(--teal);font-weight:700}
+.sv.load{background:var(--teal);color:#fff}.sv.load b{color:#fff}
+.from{padding-top:14px;font-weight:600}
+.fin{margin-top:20px;padding:12px 18px;color:#fff;background:var(--happy);line-height:1.35}
+.fin b{display:block;font-size:.875rem;letter-spacing:.03em}
+.ends{display:grid;gap:20px;position:sticky;top:72px}
+.end{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--e);padding:14px 20px 20px}
+.end.merry{--e:var(--merry)}.end.bad{--e:var(--bad)}
+.end h3{color:var(--e)}.end .nm{font-size:1.1875rem;line-height:1.3;font-weight:600}
+.end .ld{margin:12px 0 8px}.end .ld b{color:var(--teal);font-weight:700}
+.end li{padding:5px 18px;line-height:1.35;margin-top:6px}
+
+/* tuyến chung */
+.lead{max-width:44rem;margin-top:10px}
+.one{max-width:640px;margin-top:20px}
+.gain{columns:2;column-gap:28px;background:var(--paper);border:1px solid var(--line);margin-top:20px;padding:4px 22px 22px}
+.gain .ch{break-after:avoid}
+.w{break-inside:avoid;padding:8px 0;border-top:1px solid var(--line)}
+.w p{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:2px 0;line-height:1.35}
+.w em{font-style:normal;color:var(--soft);font-size:.9375rem;white-space:nowrap}
+.w small{padding:2px 0 0}
+.who{flex:none;padding:0 9px 1px;font-size:.9375rem;color:#fff;background:var(--c)}
+.who.r2{color:var(--ink)}.who.r4{background:#1d7e3c}
+.tb{overflow-x:auto;background:var(--paper);border:1px solid var(--line);margin-top:20px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:9px 18px;border-top:1px solid var(--line)}
+thead th{border-top:0;font-size:.875rem;font-weight:700;letter-spacing:.03em}
+footer{margin-top:72px;padding:30px 0 40px;background:var(--night);color:#e9defb}
+footer a{color:#fff}
+footer p{max-width:46rem}footer p+p{margin-top:8px}
+
+@media (max-width:820px){
+  .runs,.how,.cols{grid-template-columns:minmax(0,1fr)}
+  .ends{position:static}
+  .gain{columns:1}
+}
+@media (max-width:560px){
+  .wrap{padding:0 14px}
+  .hero{padding:28px 0 58px}.hero .wrap{gap:0;display:block}.hero p{font-size:1.0625rem;max-width:none;padding-right:104px}
+  .cat{position:absolute;right:10px;bottom:0;width:98px;margin:0}
+  .list,.meta,.gain,.run{padding-left:16px;padding-right:16px}
+  .sv{margin-left:-16px;margin-right:-16px;padding-left:12px}
+  .q{grid-template-columns:27px minmax(0,1fr)}
+  th,td{padding:9px 8px}th:first-child,td:first-child{padding-left:12px}td{font-size:1rem;line-height:1.35}
+  .stripe{padding:16px 14px}.stripe h2 span{font-size:2.3rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Trouble Magia</h1>
+      <p>Chọn gì để xem đủ 16 kết, chỉ cần START hai lần. Chữ trên nút lấy nguyên từ <a href="https://github.com/Foxiary/Trouble-Magia-EN/releases" style="color:inherit">bản tiếng Anh</a>, nhìn giống màn hình là đúng.</p>
+    </div>
+    <svg class="cat" viewBox="0 0 150 156" aria-hidden="true"><path d="M104 146C140 150 150 118 134 104C122 95 112 108 121 116" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M37 30L33 3L56 17Q65 14 74 17L97 3L93 30C101 42 98 57 85 65C102 82 110 116 106 152H24C20 116 28 82 45 65C32 57 29 42 37 30Z" fill="#fff"/><path d="M45 71Q65 82 85 71L87 79Q65 91 43 79Z" fill="#d94fc7"/><path d="M65 82L73 93L65 104L57 93Z" fill="#45bcd6" stroke="#fff" stroke-width="2.5"/></svg>
+  </div>
+  <div class="lace"></div>
+</header>
+
+<nav aria-label="Mục lục"><div class="in">
+  <a href="#lo-trinh">Lộ trình</a><a href="#lars" class="r2">Lars</a><a href="#ricardo" class="r3">Ricardo</a><a href="#alexei" class="r4">Alexei</a><a href="#isaiah" class="r1">Isaiah</a><a href="#sion" class="r5">Sion</a><a href="#normal" class="r0">NORMAL END</a><a href="#diem">Bảng điểm</a>
+</div></nav>
+
+<main class="wrap">
+<section id="lo-trinh">
+  <h2>Lộ trình</h2>
+  <div class="runs">
+    <div class="run">
+      <h3>Lượt 1</h3>
+      <p>START từ đầu.</p>
+      <ol>
+        <li>Chơi <a href="#lars">Lars</a> tới HAPPY END. Dọc đường lưu SAVE A, Lars 1 và Lars 2.</li>
+        <li>Load Lars 1 và Lars 2 để lấy hai kết còn lại.</li>
+        <li>Load SAVE A, đi <a href="#normal">NORMAL END</a>.</li>
+        <li>Load SAVE A, chơi <a href="#ricardo">Ricardo</a>, đủ 3 kết.</li>
+        <li>Load SAVE A, chơi <a href="#alexei">Alexei</a>, đủ 3 kết.</li>
+        <li class="open">Isaiah mở khoá.</li>
+      </ol>
+    </div>
+    <div class="run">
+      <h3>Lượt 2</h3>
+      <p>START lại, vì các câu của Isaiah ở CHAPTER 1 và 2 chỉ hiện sau khi mở khoá.</p>
+      <ol>
+        <li>Chơi <a href="#isaiah">Isaiah</a> tới HAPPY END. Dọc đường lưu SAVE B, Isaiah 1 và Isaiah 2.</li>
+        <li>Load Isaiah 1 và Isaiah 2 để lấy hai kết còn lại.</li>
+        <li class="open">Sion mở khoá.</li>
+        <li>Load SAVE B, chơi <a href="#sion">Sion</a>, đủ 3 kết.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="how">
+    <div>
+      <h3>Đọc danh sách</h3>
+      <ul>
+        <li><span class="sample">Nút tím</span> là nút cần bấm, chữ mờ là nút còn lại.</li>
+        <li>Câu nào không có trong danh sách thì chọn gì cũng được.</li>
+        <li>Lưu ngay trước câu nằm dưới vạch SAVE.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Phím mặc định trong game</h3>
+      <ul>
+        <li><kbd>X</kbd> mở MENU để SAVE và LOAD.</li>
+        <li><kbd>Y</kbd> giữ để tua, <kbd>ZL</kbd> đổi giữa tua đoạn đã đọc và tua tất cả.</li>
+        <li>Đẩy cần phải lên: nhảy tới câu chọn hoặc đoạn chưa đọc tiếp theo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="ket">
+  <h2>16 kết</h2>
+  <div class="board"><a class="bd r2" href="#lars"><b class="tag"><span>Lars</span></b><span class="happy"><i>HAPPY END</i>Emergence and Unbroken Magic</span><span class="merry"><i>MERRY BAD END</i>Happiness Inside the Shell</span><span class="bad"><i>BAD END</i>A Long, Long Hibernation</span></a><a class="bd r3" href="#ricardo"><b class="tag"><span>Ricardo</span></b><span class="happy"><i>HAPPY END</i>Conjoined Swords</span><span class="merry"><i>MERRY BAD END</i>The World Inside the Sword</span><span class="bad"><i>BAD END</i>On Ricardo's Lap</span></a><a class="bd r4" href="#alexei"><b class="tag"><span>Alexei</span></b><span class="happy"><i>HAPPY END</i>The Sparkle in My Hand</span><span class="merry"><i>MERRY BAD END</i>Out of Reach</span><span class="bad"><i>BAD END</i>Cage of Lies</span></a><a class="bd r1" href="#isaiah"><b class="tag"><span>Isaiah</span></b><span class="happy"><i>HAPPY END</i>Blood, Mud and Warm Hands</span><span class="merry"><i>MERRY BAD END</i>Wonderful in Its Own Way</span><span class="bad"><i>BAD END</i>Holding Red-Stained Hands</span></a><a class="bd r5" href="#sion"><b class="tag"><span>Sion</span></b><span class="happy"><i>HAPPY END</i>Magic That Works Miracles</span><span class="merry"><i>MERRY BAD END</i>The End of the Fairy Tale</span><span class="bad"><i>BAD END</i>A World Without Ties</span></a><a class="bd r0" href="#normal"><b class="tag"><span>Tuyến chung</span></b><span class="normal"><i>NORMAL END</i>A Reluctant Return Home</span></a></div>
+</section>
+
+<section id="lars" class="route r2">
+  <header class="stripe"><h2><span>Lars</span></h2></header>
+  <p class="meta"><b>Mở từ đầu.</b> Bắt đầu: START. Lỡ 1 câu cộng điểm vẫn lên HAPPY END.</p>
+  <div class="cols">
+    <ol class="list" aria-label="Lựa chọn để lên HAPPY END của Lars">
+<li class="ch"><b>CHAPTER 1</b> A Mishap at Rogaining</li>
+<li class="q" value="1"><i>1</i><div><p class="o on"><span>Apologize properly</span></p><p class="o"><span>Worry about injuries</span></p><small>Không cộng điểm cho Lars, nhưng SAVE A cần nó cho route Ricardo.</small></div></li>
+<li class="q" value="2"><i>2</i><div><p class="o on"><span>You're close with Ricardo</span></p><p class="o"><span>Is that attitude okay?</span></p><small>Không cộng điểm cho Lars, nhưng SAVE A cần nó cho route Alexei.</small></div></li>
+<li class="q" value="3"><i>3</i><div><p class="o on"><span>Show concern for his health</span></p><p class="o"><span>He's answering me today</span></p></div></li>
+<li class="ch"><b>CHAPTER 3</b> Heart-Pounding Midterms</li>
+<li class="q" value="4"><i>4</i><div><p class="o"><span>That seems like a waste, though...</span></p><p class="o on"><span>To each their own, right?</span></p></div></li>
+<li class="q" value="5"><i>5</i><div><p class="o on"><span>Learn magical biology from Lars</span></p><small>Menu 5 người. Nút của Isaiah và Sion bị mờ khi chưa mở khoá.</small></div></li>
+<li class="q" value="6"><i>6</i><div><p class="o"><span>Ask about his thesis award</span></p><p class="o on"><span>Ask what animals the stable has</span></p></div></li>
+<li class="ch"><b>CHAPTER 4</b> Rainy Days and the Magia Athlon</li>
+<li class="sv"><b>SAVE A</b><span>Lưu ở đây. Dùng lại cho NORMAL END, Ricardo và Alexei.</span></li>
+<li class="q" value="7"><i>7</i><div><p class="o on"><span>Maybe Lars?</span></p></div></li>
+<li class="ch"><b>CHAPTER 5</b> The Founding Festival Party</li>
+<li class="q" value="8"><i>8</i><div><p class="o on"><span>Yadori Lace</span></p></div></li>
+<li class="q" value="9"><i>9</i><div><p class="o"><span>What a little prankster</span></p><p class="o on"><span>You two are close</span></p></div></li>
+<li class="ch"><b>CHAPTER 6</b> Summer at the Villa</li>
+<li class="q" value="10"><i>10</i><div><p class="o on"><span>Let's explore the forest</span></p></div></li>
+<li class="ch"><b>CHAPTER 7</b> Lost One</li>
+<li class="q" value="11"><i>11</i><div><p class="o"><span>I'm the one who owes you</span></p><p class="o on"><span>You don't need to worry about it</span></p></div></li>
+<li class="q" value="12"><i>12</i><div><p class="o"><span>Reflect on it</span></p><p class="o on"><span>Please teach me</span></p></div></li>
+<li class="q" value="13"><i>13</i><div><p class="o"><span>Dodge the question</span></p><p class="o on"><span>Apologize honestly</span></p></div></li>
+<li class="ch"><b>CHAPTER 8</b> Resonance</li>
+<li class="q" value="14"><i>14</i><div><p class="o on"><span>It was worth turning into a cat</span></p><p class="o"><span>I'm glad I didn't turn into a mouse</span></p></div></li>
+<li class="q" value="15"><i>15</i><div><p class="o"><span>Don't hold back</span></p><p class="o on"><span>Leave it to me</span></p></div></li>
+<li class="ch"><b>CHAPTER 9</b> I Hate Getting My Hopes Up</li>
+<li class="sv"><b>SAVE Lars 1</b><span>Lưu ở đây để lấy MERRY BAD END.</span></li>
+<li class="q" value="16"><i>16</i><div><p class="o"><span>Because Lars was recognized</span></p><p class="o on"><span>Because Lars looks happy</span></p></div></li>
+<li class="ch"><b>CHAPTER 10</b> Shattered Dreams</li>
+<li class="q" value="17"><i>17</i><div><p class="o on"><span>Think it over</span></p><p class="o"><span>Answer without thinking</span></p></div></li>
+<li class="ch"><b>CHAPTER 11</b> Winter of the Chrysalis</li>
+<li class="q" value="18"><i>18</i><div><p class="o on"><span>I want to meet Artie</span></p><p class="o"><span>I'm nervous</span></p></div></li>
+<li class="ch"><b>CHAPTER 12</b> The Sound of Shell Mending</li>
+<li class="sv"><b>SAVE Lars 2</b><span>Lưu ở đây để lấy BAD END.</span></li>
+<li class="q" value="19"><i>19</i><div><p class="o"><span>Try saying something at random</span></p><p class="o on"><span>Try to remember carefully</span></p><small>Không cộng điểm, nhưng chọn nút trên là ra BAD END.</small></div></li>
+    <li class="fin"><b>HAPPY END</b> Emergence and Unbroken Magic</li>
+    </ol>
+    <div class="ends">
+      <article class="end merry"><h3>MERRY BAD END</h3><p class="nm">Happiness Inside the Shell</p><p class="ld">Load <b>SAVE Lars 1</b>, rồi chọn lần lượt:</p><ol><li><span>Because Lars was recognized</span></li><li><span>Answer without thinking</span></li><li><span>I'm nervous</span></li></ol></article><article class="end bad"><h3>BAD END</h3><p class="nm">A Long, Long Hibernation</p><p class="ld">Load <b>SAVE Lars 2</b>, rồi chọn:</p><ol><li><span>Try saying something at random</span></li></ol></article>
+    </div>
+  </div>
+</section>
+<section id="ricardo" class="route r3">
+  <header class="stripe"><h2><span>Ricardo</span></h2></header>
+  <p class="meta"><b>Mở từ đầu.</b> Bắt đầu: load SAVE A. Chơi từ SAVE A, lỡ 1 câu vẫn lên HAPPY END.</p>
+  <div class="cols">
+    <ol class="list" aria-label="Lựa chọn để lên HAPPY END của Ricardo">
+<li class="from">Chơi từ START thì chọn thêm:</li>
+<li class="ch"><b>CHAPTER 1</b> A Mishap at Rogaining</li>
+<li class="q" value="1"><i>1</i><div><p class="o on"><span>Apologize properly</span></p><p class="o"><span>Worry about injuries</span></p></div></li>
+<li class="ch"><b>CHAPTER 3</b> Heart-Pounding Midterms</li>
+<li class="q" value="2"><i>2</i><div><p class="o on"><span>Learn etiquette from Ricardo</span></p><small>Menu 5 người. Nút của Isaiah và Sion bị mờ khi chưa mở khoá.</small></div></li>
+<li class="sv load"><b>SAVE A</b><span>Load save này thì bắt đầu từ đây.</span></li>
+<li class="ch"><b>CHAPTER 4</b> Rainy Days and the Magia Athlon</li>
+<li class="q" value="3"><i>3</i><div><p class="o on"><span>Maybe Ricardo?</span></p></div></li>
+<li class="q" value="4"><i>4</i><div><p class="o on"><span>It seems like Ricardo could do it</span></p><p class="o"><span>Doesn't it get hard on you?</span></p></div></li>
+<li class="q" value="5"><i>5</i><div><p class="o"><span>The training won't go to waste</span></p><p class="o on"><span>The special training was fun</span></p></div></li>
+<li class="ch"><b>CHAPTER 5</b> The Founding Festival Party</li>
+<li class="q" value="6"><i>6</i><div><p class="o on"><span>Magical Beast Hunt</span></p></div></li>
+<li class="ch"><b>CHAPTER 6</b> Summer at the Villa</li>
+<li class="q" value="7"><i>7</i><div><p class="o on"><span>Let's go for a ride on a Sleipnir</span></p></div></li>
+<li class="ch"><b>CHAPTER 7</b> Hero</li>
+<li class="q" value="8"><i>8</i><div><p class="o on"><span>That's right</span></p><p class="o"><span>Good for you</span></p></div></li>
+<li class="q" value="9"><i>9</i><div><p class="o"><span>Glare at him a little</span></p><p class="o on"><span>Be exasperated</span></p></div></li>
+<li class="ch"><b>CHAPTER 8</b> Proof of Strength</li>
+<li class="sv"><b>SAVE Ricardo 1</b><span>Lưu ở đây để lấy BAD END.</span></li>
+<li class="q" value="10"><i>10</i><div><p class="o"><span>That's amazing</span></p><p class="o on"><span>That's unexpected</span></p></div></li>
+<li class="q" value="11"><i>11</i><div><p class="o on"><span>I'm happy</span></p><p class="o"><span>You really honor your debts</span></p></div></li>
+<li class="ch"><b>CHAPTER 9</b> The Sword That Cuts Curses</li>
+<li class="q" value="12"><i>12</i><div><p class="o on"><span>That might be kind of cool</span></p><p class="o"><span>You're really dedicated</span></p></div></li>
+<li class="ch"><b>CHAPTER 10</b> Wavering Blue Hearts</li>
+<li class="sv"><b>SAVE Ricardo 2</b><span>Lưu ở đây để lấy MERRY BAD END.</span></li>
+<li class="q" value="13"><i>13</i><div><p class="o on"><span>Don't you forget it either, Ricardo</span></p><p class="o"><span>Looking forward to that trophy</span></p></div></li>
+<li class="q" value="14"><i>14</i><div><p class="o"><span>Why don't we play a game?</span></p><p class="o on"><span>Want something to drink?</span></p></div></li>
+<li class="ch"><b>CHAPTER 11</b> Magic Sword Tournament</li>
+<li class="q" value="15"><i>15</i><div><p class="o on"><span>Laugh it off</span></p><p class="o"><span>I was shocked</span></p></div></li>
+    <li class="fin"><b>HAPPY END</b> Conjoined Swords</li>
+    </ol>
+    <div class="ends">
+      <article class="end bad"><h3>BAD END</h3><p class="nm">On Ricardo's Lap</p><p class="ld">Load <b>SAVE Ricardo 1</b>, rồi chọn lần lượt:</p><ol><li><span>That's amazing</span></li><li><span>You really honor your debts</span></li><li><span>You're really dedicated</span></li></ol></article><article class="end merry"><h3>MERRY BAD END</h3><p class="nm">The World Inside the Sword</p><p class="ld">Load <b>SAVE Ricardo 2</b>, rồi chọn lần lượt:</p><ol><li><span>Looking forward to that trophy</span></li><li><span>Why don't we play a game?</span></li><li><span>I was shocked</span></li></ol></article>
+    </div>
+  </div>
+</section>
+<section id="alexei" class="route r4">
+  <header class="stripe"><h2><span>Alexei</span></h2></header>
+  <p class="meta"><b>Mở từ đầu.</b> Bắt đầu: load SAVE A. Chơi từ SAVE A, lỡ 1 câu vẫn lên HAPPY END, trừ câu cuối cùng.</p>
+  <div class="cols">
+    <ol class="list" aria-label="Lựa chọn để lên HAPPY END của Alexei">
+<li class="from">Chơi từ START thì chọn thêm:</li>
+<li class="ch"><b>CHAPTER 1</b> A Mishap at Rogaining</li>
+<li class="q" value="1"><i>1</i><div><p class="o on"><span>You're close with Ricardo</span></p><p class="o"><span>Is that attitude okay?</span></p></div></li>
+<li class="ch"><b>CHAPTER 3</b> Heart-Pounding Midterms</li>
+<li class="q" value="2"><i>2</i><div><p class="o on"><span>Learn ancient magic from Alexei</span></p><small>Menu 5 người. Nút của Isaiah và Sion bị mờ khi chưa mở khoá.</small></div></li>
+<li class="sv load"><b>SAVE A</b><span>Load save này thì bắt đầu từ đây.</span></li>
+<li class="ch"><b>CHAPTER 4</b> Rainy Days and the Magia Athlon</li>
+<li class="q" value="3"><i>3</i><div><p class="o on"><span>Maybe Alex?</span></p></div></li>
+<li class="ch"><b>CHAPTER 5</b> The Founding Festival Party</li>
+<li class="q" value="4"><i>4</i><div><p class="o on"><span>I'm looking forward to it</span></p><p class="o"><span>I'm worried about it</span></p></div></li>
+<li class="q" value="5"><i>5</i><div><p class="o on"><span>Food Stall</span></p></div></li>
+<li class="q" value="6"><i>6</i><div><p class="o"><span>Because I'd embarrass myself</span></p><p class="o on"><span>Because I'm not a good dancer</span></p></div></li>
+<li class="ch"><b>CHAPTER 6</b> Summer at the Villa</li>
+<li class="q" value="7"><i>7</i><div><p class="o on"><span>Let's explore the cave</span></p></div></li>
+<li class="ch"><b>CHAPTER 7</b> Clown</li>
+<li class="q" value="8"><i>8</i><div><p class="o on"><span>Is it... a painting of an insect?</span></p><p class="o"><span>W-wow, it's good!</span></p></div></li>
+<li class="q" value="9"><i>9</i><div><p class="o"><span>Hard to believe, seeing you now</span></p><p class="o on"><span>I hate hearing my friend called that</span></p></div></li>
+<li class="ch"><b>CHAPTER 8</b> The Contest with Mayalise</li>
+<li class="q" value="10"><i>10</i><div><p class="o on"><span>I'm grateful, but...</span></p><p class="o"><span>It might be bad for Mayalise</span></p></div></li>
+<li class="q" value="11"><i>11</i><div><p class="o"><span>Why not talk to those around you?</span></p><p class="o on"><span>I'll always listen to you</span></p></div></li>
+<li class="ch"><b>CHAPTER 9</b> Ball of Light</li>
+<li class="q" value="12"><i>12</i><div><p class="o"><span>You looked so happy</span></p><p class="o on"><span>I got to see something rare</span></p></div></li>
+<li class="ch"><b>CHAPTER 10</b> The Attack</li>
+<li class="sv"><b>SAVE Alexei 1</b><span>Lưu ở đây để lấy BAD END.</span></li>
+<li class="q" value="13"><i>13</i><div><p class="o on"><span>I enjoy being with him</span></p><p class="o"><span>I don't really know</span></p></div></li>
+<li class="ch"><b>CHAPTER 11</b> Secret of a Starry Night</li>
+<li class="q" value="14"><i>14</i><div><p class="o on"><span>Of course I won't regret it</span></p><p class="o"><span>I'm a little scared</span></p></div></li>
+<li class="sv"><b>SAVE Alexei 2</b><span>Lưu ở đây để lấy MERRY BAD END.</span></li>
+<li class="q" value="15"><i>15</i><div><p class="o on"><span>Don't give up, keep trying</span></p><p class="o"><span>It's not going well</span></p><small>Phải chọn đúng: nút dưới dẫn tới MERRY BAD END dù điểm cao tới đâu.</small></div></li>
+    <li class="fin"><b>HAPPY END</b> The Sparkle in My Hand</li>
+    </ol>
+    <div class="ends">
+      <article class="end bad"><h3>BAD END</h3><p class="nm">Cage of Lies</p><p class="ld">Load <b>SAVE Alexei 1</b>, rồi chọn lần lượt:</p><ol><li><span>I don't really know</span></li><li><span>I'm a little scared</span></li><li><span>It's not going well</span></li></ol></article><article class="end merry"><h3>MERRY BAD END</h3><p class="nm">Out of Reach</p><p class="ld">Load <b>SAVE Alexei 2</b>, rồi chọn:</p><ol><li><span>It's not going well</span></li></ol></article>
+    </div>
+  </div>
+</section>
+<section id="isaiah" class="route r1">
+  <header class="stripe"><h2><span>Isaiah</span></h2></header>
+  <p class="meta"><b>Mở khi đã xem HAPPY END của Lars, Ricardo và Alexei.</b> Bắt đầu: START lại từ đầu. Lỡ 2 câu vẫn lên HAPPY END.</p>
+  <div class="cols">
+    <ol class="list" aria-label="Lựa chọn để lên HAPPY END của Isaiah">
+<li class="ch"><b>CHAPTER 1</b> A Mishap at Rogaining</li>
+<li class="q" value="1"><i>1</i><div><p class="o on"><span>It would be reassuring if he joined</span></p><p class="o"><span>I hope it goes well</span></p></div></li>
+<li class="ch"><b>CHAPTER 2</b> A Stormy Magic Opera</li>
+<li class="q" value="2"><i>2</i><div><p class="o on"><span>I want one eventually</span></p><p class="o"><span>I've never thought about it</span></p></div></li>
+<li class="q" value="3"><i>3</i><div><p class="o"><span>That's unthinkable</span></p><p class="o on"><span>A strange feeling</span></p></div></li>
+<li class="ch"><b>CHAPTER 3</b> Heart-Pounding Midterms</li>
+<li class="sv"><b>SAVE B</b><span>Lưu ở đây. Dùng lại cho Sion.</span></li>
+<li class="q" value="4"><i>4</i><div><p class="o on"><span>Learn enchantment from Isaiah</span></p><small>Menu 5 người.</small></div></li>
+<li class="ch"><b>CHAPTER 4</b> Rainy Days and the Magia Athlon</li>
+<li class="q" value="5"><i>5</i><div><p class="o on"><span>Maybe Isaiah?</span></p></div></li>
+<li class="ch"><b>CHAPTER 5</b> The Founding Festival Party</li>
+<li class="q" value="6"><i>6</i><div><p class="o on"><span>Magic Doll Match</span></p></div></li>
+<li class="ch"><b>CHAPTER 6</b> Summer at the Villa</li>
+<li class="q" value="7"><i>7</i><div><p class="o on"><span>Let's go fishing</span></p></div></li>
+<li class="ch"><b>CHAPTER 7</b> Caretaker</li>
+<li class="q" value="8"><i>8</i><div><p class="o on"><span>So it did happen sometimes?</span></p><p class="o"><span>I should have said something</span></p></div></li>
+<li class="q" value="9"><i>9</i><div><p class="o"><span>It's a great learning experience</span></p><p class="o on"><span>The work is fun</span></p></div></li>
+<li class="ch"><b>CHAPTER 8</b> The Overprotective Poet</li>
+<li class="sv"><b>SAVE Isaiah 1</b><span>Lưu ở đây để lấy BAD END.</span></li>
+<li class="q" value="10"><i>10</i><div><p class="o"><span>It was refreshing</span></p><p class="o on"><span>Cute</span></p></div></li>
+<li class="q" value="11"><i>11</i><div><p class="o on"><span>Look up</span></p><p class="o"><span>Don't look up</span></p></div></li>
+<li class="ch"><b>CHAPTER 9</b> Isaiah's Secret</li>
+<li class="q" value="12"><i>12</i><div><p class="o on"><span>Go along with Isaiah's words</span></p><p class="o"><span>Thank Isaiah</span></p></div></li>
+<li class="ch"><b>CHAPTER 10</b> Confession</li>
+<li class="sv"><b>SAVE Isaiah 2</b><span>Lưu ở đây để lấy MERRY BAD END.</span></li>
+<li class="q" value="13"><i>13</i><div><p class="o"><span>Didn't you hate it?</span></p><p class="o on"><span>You protected it from the shadows</span></p></div></li>
+<li class="q" value="14"><i>14</i><div><p class="o"><span>I just said what I thought</span></p><p class="o on"><span>Make a joke of it</span></p></div></li>
+<li class="ch"><b>CHAPTER 11</b> Liberation Katilna</li>
+<li class="q" value="15"><i>15</i><div><p class="o"><span>You're petting me too much</span></p><p class="o on"><span>I want to pat Isaiah too</span></p></div></li>
+    <li class="fin"><b>HAPPY END</b> Blood, Mud and Warm Hands</li>
+    </ol>
+    <div class="ends">
+      <article class="end bad"><h3>BAD END</h3><p class="nm">Holding Red-Stained Hands</p><p class="ld">Load <b>SAVE Isaiah 1</b>, rồi chọn lần lượt:</p><ol><li><span>It was refreshing</span></li><li><span>Don't look up</span></li><li><span>Thank Isaiah</span></li><li><span>Didn't you hate it?</span></li></ol></article><article class="end merry"><h3>MERRY BAD END</h3><p class="nm">Wonderful in Its Own Way</p><p class="ld">Load <b>SAVE Isaiah 2</b>, rồi chọn lần lượt:</p><ol><li><span>Didn't you hate it?</span></li><li><span>I just said what I thought</span></li><li><span>You're petting me too much</span></li></ol></article>
+    </div>
+  </div>
+</section>
+<section id="sion" class="route r5">
+  <header class="stripe"><h2><span>Sion</span></h2></header>
+  <p class="meta"><b>Mở khi đã xem HAPPY END của Isaiah.</b> Bắt đầu: load SAVE B. Chơi từ SAVE B, năm câu đầu phải đúng hết. Sai một câu là không đủ điểm vào route.</p>
+  <div class="cols">
+    <ol class="list" aria-label="Lựa chọn để lên HAPPY END của Sion">
+<li class="from">Chơi từ START thì chọn thêm:</li>
+<li class="ch"><b>CHAPTER 1</b> A Mishap at Rogaining</li>
+<li class="q" value="1"><i>1</i><div><p class="o on"><span>Express my gratitude</span></p><p class="o"><span>Say I've learned my lesson</span></p><small>Chỉ hiện khi Sion đã mở. Chơi từ SAVE B thì không có câu này.</small></div></li>
+<li class="sv load"><b>SAVE B</b><span>Load save này thì bắt đầu từ đây.</span></li>
+<li class="ch"><b>CHAPTER 3</b> Heart-Pounding Midterms</li>
+<li class="q" value="2"><i>2</i><div><p class="o on"><span>Learn magic pharmacy from Sion</span></p><small>Menu 5 người.</small></div></li>
+<li class="ch"><b>CHAPTER 4</b> Rainy Days and the Magia Athlon</li>
+<li class="q" value="3"><i>3</i><div><p class="o on"><span>Maybe President Sion?</span></p></div></li>
+<li class="ch"><b>CHAPTER 5</b> The Founding Festival Party</li>
+<li class="q" value="4"><i>4</i><div><p class="o on"><span>Drink Stall</span></p></div></li>
+<li class="ch"><b>CHAPTER 6</b> Summer at the Villa</li>
+<li class="q" value="5"><i>5</i><div><p class="o on"><span>It must be something precious</span></p><p class="o"><span>What a lovely watch</span></p></div></li>
+<li class="q" value="6"><i>6</i><div><p class="o on"><span>Let's go gather herbs</span></p></div></li>
+<li class="q" value="7"><i>7</i><div><p class="o"><span>Press him on the Silver-leaf Tree</span></p><p class="o on"><span>Apologize</span></p></div></li>
+<li class="ch"><b>CHAPTER 7</b> Enabler</li>
+<li class="q" value="8"><i>8</i><div><p class="o"><span>Feel sorry about it</span></p><p class="o on"><span>Be grateful</span></p></div></li>
+<li class="q" value="9"><i>9</i><div><p class="o on"><span>Ask about his favorite animal</span></p><p class="o"><span>Ask about his least favorite animal</span></p></div></li>
+<li class="ch"><b>CHAPTER 8</b> Mage Heading Toward Death</li>
+<li class="q" value="10"><i>10</i><div><p class="o on"><span>I'm not scared or anything...</span></p><p class="o"><span>I'm worried</span></p></div></li>
+<li class="sv"><b>SAVE Sion 1</b><span>Lưu ở đây để lấy BAD END.</span></li>
+<li class="q" value="11"><i>11</i><div><p class="o on"><span>Say it plainly</span></p><p class="o"><span>Break it to them gently</span></p></div></li>
+<li class="ch"><b>CHAPTER 9</b> Memories in the Sunset</li>
+<li class="q" value="12"><i>12</i><div><p class="o"><span>That gave me courage</span></p><p class="o on"><span>I was happy</span></p></div></li>
+<li class="ch"><b>CHAPTER 10</b> The Reason I'm Here Now</li>
+<li class="sv"><b>SAVE Sion 2</b><span>Lưu ở đây để lấy MERRY BAD END.</span></li>
+<li class="q" value="13"><i>13</i><div><p class="o on"><span>Wouldn't I be a bother to you?</span></p><p class="o"><span>Wouldn't you find it unpleasant?</span></p></div></li>
+<li class="ch"><b>CHAPTER 11</b> True Feelings</li>
+<li class="q" value="14"><i>14</i><div><p class="o"><span>I try hard because you're here</span></p><p class="o on"><span>Please take care too, President</span></p></div></li>
+<li class="q" value="15"><i>15</i><div><p class="o"><span>It's fine</span></p><p class="o on"><span>Be evasive</span></p></div></li>
+    <li class="fin"><b>HAPPY END</b> Magic That Works Miracles</li>
+    </ol>
+    <div class="ends">
+      <article class="end bad"><h3>BAD END</h3><p class="nm">A World Without Ties</p><p class="ld">Load <b>SAVE Sion 1</b>, rồi chọn lần lượt:</p><ol><li><span>Break it to them gently</span></li><li><span>That gave me courage</span></li><li><span>Wouldn't you find it unpleasant?</span></li><li><span>I try hard because you're here</span></li></ol></article><article class="end merry"><h3>MERRY BAD END</h3><p class="nm">The End of the Fairy Tale</p><p class="ld">Load <b>SAVE Sion 2</b>, rồi chọn lần lượt:</p><ol><li><span>Wouldn't you find it unpleasant?</span></li><li><span>I try hard because you're here</span></li><li><span>It's fine</span></li></ol></article>
+    </div>
+  </div>
+</section>
+
+<section id="normal" class="route r0">
+  <header class="stripe"><h2><span>Normal End</span></h2></header>
+  <p class="meta"><b>Có khi không ai đủ 5 điểm.</b> Bắt đầu: load SAVE A.</p>
+  <ol class="list one">
+    <li class="sv load"><b>SAVE A</b><span>Load save này thì bắt đầu từ đây.</span></li>
+<li class="ch"><b>CHAPTER 4</b> Rainy Days and the Magia Athlon</li>
+<li class="q"><i>1</i><div><p class="o on"><span>Maybe Ricardo?</span></p><small>Chọn ai cũng được, trừ Lars.</small></div></li>
+<li class="q"><i>2</i><div><p class="o"><span>It seems like Ricardo could do it</span></p><p class="o on"><span>Doesn't it get hard on you?</span></p></div></li>
+<li class="q"><i>3</i><div><p class="o on"><span>The training won't go to waste</span></p><p class="o"><span>The special training was fun</span></p></div></li>
+<li class="ch"><b>CHAPTER 5</b> The Founding Festival Party</li>
+<li class="q"><i>4</i><div><p class="o"><span>I'm looking forward to it</span></p><p class="o on"><span>I'm worried about it</span></p></div></li>
+<li class="q"><i>5</i><div><p class="o on"><span>Food Stall</span></p><small>Quầy nào cũng được, trừ Yadori Lace.</small></div></li>
+<li class="q"><i>6</i><div><p class="o on"><span>Because I'd embarrass myself</span></p><p class="o"><span>Because I'm not a good dancer</span></p></div></li>
+<li class="q"><i>7</i><div><p class="o on"><span>What a little prankster</span></p><p class="o"><span>You two are close</span></p></div></li>
+<li class="ch"><b>CHAPTER 6</b> Summer at the Villa</li>
+<li class="q"><i>8</i><div><p class="o on"><span>Let's explore the cave</span></p><small>Đi đâu cũng được, trừ Let's explore the forest.</small></div></li>
+    <li class="fin" style="background:var(--normal)"><b>NORMAL END</b> A Reluctant Return Home</li>
+  </ol>
+</section>
+
+<section id="diem">
+  <h2>Bảng điểm</h2>
+  <p class="lead">Mỗi câu đúng cộng 1 điểm cho một người. Cuối CHAPTER 6, ai được từ 5 điểm trở lên và cao nhất thì vào route người đó. Từ CHAPTER 7 chỉ còn cộng điểm cho người ấy.</p>
+  <div class="tb"><table><thead><tr><th>Route</th><th>HAPPY END</th><th>MERRY BAD END</th><th>BAD END</th></tr></thead><tbody><tr><th scope="row"><b class="who r2">Lars</b></th><td>từ 14</td><td>13 trở xuống</td><td>chọn sai câu cuối</td></tr><tr><th scope="row"><b class="who r3">Ricardo</b></th><td>từ 13</td><td>10 đến 12</td><td>9 trở xuống ở CHAPTER 10</td></tr><tr><th scope="row"><b class="who r4">Alexei</b></th><td>từ 13</td><td>chọn sai câu cuối</td><td>12 trở xuống</td></tr><tr><th scope="row"><b class="who r1">Isaiah</b></th><td>từ 13</td><td>10 đến 12</td><td>9 trở xuống ở CHAPTER 10</td></tr><tr><th scope="row"><b class="who r5">Sion</b></th><td>từ 13</td><td>11 đến 12</td><td>10 trở xuống ở CHAPTER 11</td></tr></tbody></table></div>
+  <ol class="gain" aria-label="Tuyến chung: mỗi nút cộng điểm cho ai"><li class="ch"><b>CHAPTER 1</b> A Mishap at Rogaining</li><li class="w"><p><span>Express my gratitude</span><b class="who r5">Sion</b></p><p><span>Say I've learned my lesson</span><em>không ai</em></p><small>Chỉ hiện khi Sion đã mở.</small></li><li class="w"><p><span>Apologize properly</span><b class="who r3">Ricardo</b></p><p><span>Worry about injuries</span><em>không ai</em></p></li><li class="w"><p><span>It would be reassuring if he joined</span><b class="who r1">Isaiah</b></p><p><span>I hope it goes well</span><em>không ai</em></p><small>Chỉ hiện khi Isaiah đã mở.</small></li><li class="w"><p><span>You're close with Ricardo</span><b class="who r4">Alexei</b></p><p><span>Is that attitude okay?</span><em>không ai</em></p></li><li class="w"><p><span>Show concern for his health</span><b class="who r2">Lars</b></p><p><span>He's answering me today</span><em>không ai</em></p></li><li class="ch"><b>CHAPTER 2</b> A Stormy Magic Opera</li><li class="w"><p><span>I want one eventually</span><b class="who r1">Isaiah</b></p><p><span>I've never thought about it</span><em>không ai</em></p><small>Chỉ hiện khi Isaiah đã mở.</small></li><li class="w"><p><span>That's unthinkable</span><em>không ai</em></p><p><span>A strange feeling</span><b class="who r1">Isaiah</b></p><small>Chỉ hiện khi Isaiah đã mở.</small></li><li class="ch"><b>CHAPTER 3</b> Heart-Pounding Midterms</li><li class="w"><p><span>That seems like a waste, though...</span><em>không ai</em></p><p><span>To each their own, right?</span><b class="who r2">Lars</b></p></li><li class="w"><p><span>Learn enchantment from Isaiah</span><b class="who r1">Isaiah</b></p><p><span>Learn magical biology from Lars</span><b class="who r2">Lars</b></p><p><span>Learn etiquette from Ricardo</span><b class="who r3">Ricardo</b></p><p><span>Learn ancient magic from Alexei</span><b class="who r4">Alexei</b></p><p><span>Learn magic pharmacy from Sion</span><b class="who r5">Sion</b></p></li><li class="w"><p><span>Ask about his thesis award</span><em>không ai</em></p><p><span>Ask what animals the stable has</span><b class="who r2">Lars</b></p><small>Chỉ hiện khi học với Lars.</small></li><li class="ch"><b>CHAPTER 4</b> Rainy Days and the Magia Athlon</li><li class="w"><p><span>Maybe Isaiah?</span><b class="who r1">Isaiah</b></p><p><span>Maybe Lars?</span><b class="who r2">Lars</b></p><p><span>Maybe Ricardo?</span><b class="who r3">Ricardo</b></p><p><span>Maybe Alex?</span><b class="who r4">Alexei</b></p><p><span>Maybe President Sion?</span><b class="who r5">Sion</b></p></li><li class="w"><p><span>It seems like Ricardo could do it</span><b class="who r3">Ricardo</b></p><p><span>Doesn't it get hard on you?</span><em>không ai</em></p></li><li class="w"><p><span>The training won't go to waste</span><em>không ai</em></p><p><span>The special training was fun</span><b class="who r3">Ricardo</b></p></li><li class="ch"><b>CHAPTER 5</b> The Founding Festival Party</li><li class="w"><p><span>I'm looking forward to it</span><b class="who r4">Alexei</b></p><p><span>I'm worried about it</span><em>không ai</em></p></li><li class="w"><p><span>Magic Doll Match</span><b class="who r1">Isaiah</b></p><p><span>Yadori Lace</span><b class="who r2">Lars</b></p><p><span>Magical Beast Hunt</span><b class="who r3">Ricardo</b></p><p><span>Food Stall</span><b class="who r4">Alexei</b></p><p><span>Drink Stall</span><b class="who r5">Sion</b></p></li><li class="w"><p><span>Because I'd embarrass myself</span><em>không ai</em></p><p><span>Because I'm not a good dancer</span><b class="who r4">Alexei</b></p></li><li class="w"><p><span>Read the myth</span><em>không ai</em></p><p><span>Don't read the myth</span><em>không ai</em></p></li><li class="w"><p><span>What a little prankster</span><em>không ai</em></p><p><span>You two are close</span><b class="who r2">Lars</b></p></li><li class="ch"><b>CHAPTER 6</b> Summer at the Villa</li><li class="w"><p><span>It must be something precious</span><b class="who r5">Sion</b></p><p><span>What a lovely watch</span><em>không ai</em></p><small>Chỉ hiện khi Sion đã mở.</small></li><li class="w"><p><span>Let's go fishing</span><b class="who r1">Isaiah</b></p><p><span>Let's explore the forest</span><b class="who r2">Lars</b></p><p><span>Let's go for a ride on a Sleipnir</span><b class="who r3">Ricardo</b></p><p><span>Let's explore the cave</span><b class="who r4">Alexei</b></p><p><span>Let's go gather herbs</span><b class="who r5">Sion</b></p></li><li class="w"><p><span>Press him on the Silver-leaf Tree</span><em>không ai</em></p><p><span>Apologize</span><b class="who r5">Sion</b></p><small>Chỉ hiện khi Sion đã mở.</small></li></ol>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>Lựa chọn, điểm và điều kiện kết đọc thẳng từ kịch bản của game (Switch, bản Nhật v0). Danh sách Lars đã chơi thử tới HAPPY END trên Ryujinx. Các danh sách còn lại mới chạy thử bằng cách mô phỏng kịch bản, chưa bấm lại từng câu trong game.</p>
+  <p>Trang của bản dịch <a href="https://github.com/Foxiary/Trouble-Magia-EN">Trouble-Magia-EN</a>. Thấy chỗ nào sai thì <a href="https://github.com/Foxiary/Trouble-Magia-EN/issues">báo ở đây</a>.</p>
+</div></footer>
+<script>
+(function(){
+  var a=[].slice.call(document.querySelectorAll('nav a')),bar=document.querySelector('nav .in'),last;
+  function spy(){
+    var c=null;
+    a.forEach(function(x){if(document.getElementById(x.hash.slice(1)).getBoundingClientRect().top<=120)c=x});
+    if(innerHeight+scrollY>=document.body.offsetHeight-4)c=a[a.length-1];
+    if(c===last)return; last=c;
+    a.forEach(function(x){x.classList.toggle('on',x===c)});
+    if(c&&bar.scrollWidth>bar.clientWidth)bar.scrollTo({left:c.offsetLeft-(bar.clientWidth-c.offsetWidth)/2});
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+})();
+</script>
+</body>
+</html>

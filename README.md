@@ -8,6 +8,10 @@ You need your own copy of the game.
 
 Download `TroubleMagiaEN-v….zip` from [Releases](https://github.com/Foxiary/Trouble-Magia-EN/releases). `INSTALL.txt` inside the zip has the steps for Ryujinx, Eden/yuzu and a real Switch. The zip holds a mod folder with only the files the patch replaces; nothing in your game is overwritten, and deleting the folder removes the patch.
 
+## Walkthrough
+
+[Which choices unlock all 16 endings](https://foxiary.github.io/Trouble-Magia-EN/) (page in Vietnamese; the button texts are the ones of this patch). The page is `docs/index.html`.
+
 ## What is in English
 
 - **Story:** all dialogue and narration, speaker names, choices and the AFTERWORD chapters. Lines are wrapped to the real width of the game's font and stay clear of the waiting icon.
