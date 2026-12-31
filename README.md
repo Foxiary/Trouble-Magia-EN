@@ -10,7 +10,7 @@ Download `TroubleMagiaEN-v….zip` from [Releases](https://github.com/Foxiary/Tr
 
 ## Walkthrough
 
-[Which choices unlock all 16 endings](https://foxiary.github.io/Trouble-Magia-EN/) (page in Vietnamese; the button texts are the ones of this patch). The page is `docs/index.html`.
+[Which choices unlock all 16 endings](https://foxiary.github.io/Trouble-Magia-EN/) (the button texts are the ones of this patch). The page is `docs/index.html`.
 
 ## What is in English
 
